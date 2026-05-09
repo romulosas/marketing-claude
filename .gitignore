@@ -1,0 +1,30 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+._*
+**/.DS_Store
+**/Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cache/
+
+# Claude Code — solo lo personal del usuario, no la configuración del proyecto
+.claude/settings.local.json
+.claude/.session*
+.claude/cache/
+.claude/logs/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# Capturas no curadas (descomentar si se quieren mantener fuera del repo)
+# Screenshot from*.png
